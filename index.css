@@ -4,6 +4,10 @@ body {
     font-family: Oxygen;
     font-weight: bold;
     text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
 }
 
 h1 {
@@ -47,5 +51,6 @@ p#save-el{
     border-radius: 16px;
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.15);
     max-width: 1200px;
+    padding: 25px 50px;
 }
 
